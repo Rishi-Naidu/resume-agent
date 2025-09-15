@@ -1,0 +1,10 @@
+streamlit
+python-docx
+PyPDF2
+langchain>=0.1.0
+langchain-openai>=0.0.5
+python-dotenv
+tiktoken
+chromadb>=0.4.22
+langchain-chroma>=0.2.3
+hnswlib>=0.7.0
